@@ -209,6 +209,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0067-add-binary](https://github.com/kashyap-himanshu/leetcode/tree/master/0067-add-binary) |
 | [0069-sqrtx](https://github.com/kashyap-himanshu/leetcode/tree/master/0069-sqrtx) |
 | [0070-climbing-stairs](https://github.com/kashyap-himanshu/leetcode/tree/master/0070-climbing-stairs) |
+| [0096-unique-binary-search-trees](https://github.com/kashyap-himanshu/leetcode/tree/master/0096-unique-binary-search-trees) |
 | [0189-rotate-array](https://github.com/kashyap-himanshu/leetcode/tree/master/0189-rotate-array) |
 | [0263-ugly-number](https://github.com/kashyap-himanshu/leetcode/tree/master/0263-ugly-number) |
 | [0292-nim-game](https://github.com/kashyap-himanshu/leetcode/tree/master/0292-nim-game) |
@@ -293,6 +294,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0022-generate-parentheses](https://github.com/kashyap-himanshu/leetcode/tree/master/0022-generate-parentheses) |
 | [0042-trapping-rain-water](https://github.com/kashyap-himanshu/leetcode/tree/master/0042-trapping-rain-water) |
 | [0070-climbing-stairs](https://github.com/kashyap-himanshu/leetcode/tree/master/0070-climbing-stairs) |
+| [0096-unique-binary-search-trees](https://github.com/kashyap-himanshu/leetcode/tree/master/0096-unique-binary-search-trees) |
 | [0198-house-robber](https://github.com/kashyap-himanshu/leetcode/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/kashyap-himanshu/leetcode/tree/master/0213-house-robber-ii) |
 | [0337-house-robber-iii](https://github.com/kashyap-himanshu/leetcode/tree/master/0337-house-robber-iii) |
@@ -390,6 +392,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/kashyap-himanshu/leetcode/tree/master/0094-binary-tree-inorder-traversal) |
+| [0096-unique-binary-search-trees](https://github.com/kashyap-himanshu/leetcode/tree/master/0096-unique-binary-search-trees) |
 | [0098-validate-binary-search-tree](https://github.com/kashyap-himanshu/leetcode/tree/master/0098-validate-binary-search-tree) |
 | [0100-same-tree](https://github.com/kashyap-himanshu/leetcode/tree/master/0100-same-tree) |
 | [0101-symmetric-tree](https://github.com/kashyap-himanshu/leetcode/tree/master/0101-symmetric-tree) |
@@ -463,6 +466,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/kashyap-himanshu/leetcode/tree/master/0094-binary-tree-inorder-traversal) |
+| [0096-unique-binary-search-trees](https://github.com/kashyap-himanshu/leetcode/tree/master/0096-unique-binary-search-trees) |
 | [0098-validate-binary-search-tree](https://github.com/kashyap-himanshu/leetcode/tree/master/0098-validate-binary-search-tree) |
 | [0100-same-tree](https://github.com/kashyap-himanshu/leetcode/tree/master/0100-same-tree) |
 | [0101-symmetric-tree](https://github.com/kashyap-himanshu/leetcode/tree/master/0101-symmetric-tree) |
@@ -545,6 +549,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search Tree
 |  |
 | ------- |
+| [0096-unique-binary-search-trees](https://github.com/kashyap-himanshu/leetcode/tree/master/0096-unique-binary-search-trees) |
 | [0098-validate-binary-search-tree](https://github.com/kashyap-himanshu/leetcode/tree/master/0098-validate-binary-search-tree) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/kashyap-himanshu/leetcode/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 ## DP on Trees
