@@ -3,17 +3,14 @@ class Solution {
 public:
 int sum=0;
  void fun(TreeNode* root,string r){
-     if(root==NULL)return;
-    if(root->left==NULL && root->right==NULL){
-        if(r=="left"){
-            sum+=root->val;
-            return;
-        }else{
-            return;
-        }
+    if(root==NULL){
+        return;
     }
+   
     fun(root->left,"left");
+    if(r=="left" && root->left==NULL && root->right==NULL)sum+=root->val;
     fun(root->right,"right");
+    
     return;
    
     
