@@ -56,6 +56,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1992-find-all-groups-of-farmland](https://github.com/kashyap-himanshu/leetcode/tree/master/1992-find-all-groups-of-farmland) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/kashyap-himanshu/leetcode/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2256-minimum-average-difference](https://github.com/kashyap-himanshu/leetcode/tree/master/2256-minimum-average-difference) |
+| [2381-shifting-letters-ii](https://github.com/kashyap-himanshu/leetcode/tree/master/2381-shifting-letters-ii) |
 | [2491-divide-players-into-teams-of-equal-skill](https://github.com/kashyap-himanshu/leetcode/tree/master/2491-divide-players-into-teams-of-equal-skill) |
 | [2530-maximal-score-after-applying-k-operations](https://github.com/kashyap-himanshu/leetcode/tree/master/2530-maximal-score-after-applying-k-operations) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/kashyap-himanshu/leetcode/tree/master/2778-sum-of-squares-of-special-elements) |
@@ -211,6 +212,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1844-replace-all-digits-with-characters](https://github.com/kashyap-himanshu/leetcode/tree/master/1844-replace-all-digits-with-characters) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/kashyap-himanshu/leetcode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2315-count-asterisks](https://github.com/kashyap-himanshu/leetcode/tree/master/2315-count-asterisks) |
+| [2381-shifting-letters-ii](https://github.com/kashyap-himanshu/leetcode/tree/master/2381-shifting-letters-ii) |
 | [2904-shortest-and-lexicographically-smallest-beautiful-string](https://github.com/kashyap-himanshu/leetcode/tree/master/2904-shortest-and-lexicographically-smallest-beautiful-string) |
 | [3498-reverse-degree-of-a-string](https://github.com/kashyap-himanshu/leetcode/tree/master/3498-reverse-degree-of-a-string) |
 | [3527-find-the-most-common-response](https://github.com/kashyap-himanshu/leetcode/tree/master/3527-find-the-most-common-response) |
@@ -675,6 +677,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/kashyap-himanshu/leetcode/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [2256-minimum-average-difference](https://github.com/kashyap-himanshu/leetcode/tree/master/2256-minimum-average-difference) |
+| [2381-shifting-letters-ii](https://github.com/kashyap-himanshu/leetcode/tree/master/2381-shifting-letters-ii) |
 | [3964-minimum-lights-to-illuminate-a-road](https://github.com/kashyap-himanshu/leetcode/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Memoization
 |  |
