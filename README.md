@@ -42,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0733-flood-fill](https://github.com/kashyap-himanshu/leetcode/tree/master/0733-flood-fill) |
 | [0778-swim-in-rising-water](https://github.com/kashyap-himanshu/leetcode/tree/master/0778-swim-in-rising-water) |
 | [0835-image-overlap](https://github.com/kashyap-himanshu/leetcode/tree/master/0835-image-overlap) |
+| [0848-shifting-letters](https://github.com/kashyap-himanshu/leetcode/tree/master/0848-shifting-letters) |
 | [0871-minimum-number-of-refueling-stops](https://github.com/kashyap-himanshu/leetcode/tree/master/0871-minimum-number-of-refueling-stops) |
 | [0898-bitwise-ors-of-subarrays](https://github.com/kashyap-himanshu/leetcode/tree/master/0898-bitwise-ors-of-subarrays) |
 | [0994-rotting-oranges](https://github.com/kashyap-himanshu/leetcode/tree/master/0994-rotting-oranges) |
@@ -203,6 +204,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0767-reorganize-string](https://github.com/kashyap-himanshu/leetcode/tree/master/0767-reorganize-string) |
 | [0796-rotate-string](https://github.com/kashyap-himanshu/leetcode/tree/master/0796-rotate-string) |
 | [0838-push-dominoes](https://github.com/kashyap-himanshu/leetcode/tree/master/0838-push-dominoes) |
+| [0848-shifting-letters](https://github.com/kashyap-himanshu/leetcode/tree/master/0848-shifting-letters) |
 | [0856-score-of-parentheses](https://github.com/kashyap-himanshu/leetcode/tree/master/0856-score-of-parentheses) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/kashyap-himanshu/leetcode/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1021-remove-outermost-parentheses](https://github.com/kashyap-himanshu/leetcode/tree/master/1021-remove-outermost-parentheses) |
@@ -675,6 +677,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Prefix Sum
 |  |
 | ------- |
+| [0848-shifting-letters](https://github.com/kashyap-himanshu/leetcode/tree/master/0848-shifting-letters) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/kashyap-himanshu/leetcode/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [2256-minimum-average-difference](https://github.com/kashyap-himanshu/leetcode/tree/master/2256-minimum-average-difference) |
 | [2381-shifting-letters-ii](https://github.com/kashyap-himanshu/leetcode/tree/master/2381-shifting-letters-ii) |
